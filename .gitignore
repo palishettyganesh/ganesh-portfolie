@@ -1,0 +1,99 @@
+
+# =====================================
+# DEPENDENCIES
+# =====================================
+node_modules/
+**/node_modules/
+
+# =====================================
+# ENVIRONMENT VARIABLES - SECURITY
+# =====================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# =====================================
+# BUILD OUTPUT
+# =====================================
+dist/
+build/
+out/
+coverage/
+.next/
+.cache/
+.vite/
+
+# =====================================
+# LOG FILES
+# =====================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =====================================
+# FRONTEND - REACT + VITE
+# =====================================
+frontend/dist/
+frontend/.vite/
+
+# =====================================
+# BACKEND - NODE + EXPRESS
+# =====================================
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/tmp/
+backend/temp/
+
+# =====================================
+# CLOUDINARY / MEDIA
+# =====================================
+*.tmp
+*.temp
+*.part
+
+# =====================================
+# DATABASE / LOCAL DATA
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+dump/
+backups/
+
+# =====================================
+# TESTING
+# =====================================
+.nyc_output/
+playwright-report/
+test-results/
+
+# =====================================
+# EDITORS
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =====================================
+# DEPLOYMENT / SECRETS
+# =====================================
+.vercel/
+.netlify/
+.firebase/
+
+# =====================================
+# TYPESCRIPT
+# =====================================
+*.tsbuildinfo
+
+# =====================================
+# OPERATING SYSTEM
+# =====================================
+Desktop.ini
