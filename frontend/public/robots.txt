@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://ganeshpalisetty.dev/sitemap.xml
+Sitemap: https://ganesh-portfolie.vercel.app/sitemap.xml
